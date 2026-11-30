@@ -1,40 +1,30 @@
-<!-- <h1 align="center">Hi there, I'm Muhammad Adzan Nurkholiq 👋</h1>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&height=52&lines=Muhammad+Adzan+Nurkholiq;Software+Architect+%26+AI+Systems+Engineer;Learning+Business+%26+Product+Growth" alt="Typing SVG" />
+  <br />
+  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="360" alt="Developer Coding" />
+</div>
 
-<p align="center">
-  <b>Web Developer</b> · Full-Stack Enthusiast · Lifelong Learner
-</p> -->
-
-<!-- <p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-adzan/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/a.jann26">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Adzan-kq&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
-</p> -->
-
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Muhammad%20Adzan%20Nurkholiq&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Web%20Developer%20%7C%20Full-Stack%20Enthusiast&descAlignY=55&descSize=18"
-    width="100%"
-    alt="Animated Header"
-  />
-</p>
 
 ## 🚀 About Me
 
-- 💫 I love learning new things I've never tried before.
-- 🌐 I build web applications and enjoy working across the full stack.
-- 🤝 I'm open to **collaboration** and **discussions about web development**.
+I'm a **Full-Stack Web Developer** from Cimahi who likes building practical web apps from front to back—and picking up new skills along the way.
+
+- 💫 Always curious and happy to try things I haven't touched before.
+- 🌐 Enjoy working across the stack, from clean UI to reliable backend logic.
+- 🤝 Open to *collaboration* and *discussions about web development*.
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/muhammad-adzan/).
+
+## 🎯 Direction & Growth
+
+- 🏗️ **Software Architect:** Learning how to design scalable, maintainable systems and make clear architectural trade-offs as products grow.
+- 🤖 **AI Systems Engineer:** Exploring how to integrate AI capabilities and intelligent workflows into real-world applications reliably.
+- 📈 **Business & Product Growth:** Learning the business side of things—how products create value, solve user problems, and grow sustainably.
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Languages & Frameworks
-
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -47,37 +37,27 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 ### Databases
-
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### Tools & Platforms
-
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 ---
 
 ## 📊 GitHub Stats
+
 <p align="center">
-  <img
-    height="180"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Adzan-kq&theme=github_dark"
-    alt="GitHub statistics"
-  />
-  <img
-    height="180"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Adzan-kq&theme=github_dark"
-    alt="Most used languages"
-  />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Adzan-kq&theme=github_dark" alt="GitHub statistics" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Adzan-kq&theme=github_dark" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Adzan-kq&theme=github-dark-blue&hide_border=true"
-    alt="GitHub streak"
-  />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adzan-kq&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
