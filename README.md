@@ -7,7 +7,7 @@
 
 ## 🚀 About Me
 
-I'm a **Full-Stack Web Developer** from Cimahi who likes building practical web apps from front to back—and picking up new skills along the way.
+I'm a **Software Developer** from Cimahi who likes building practical web apps from front to back—and picking up new skills along the way.
 
 - 💫 Always curious and happy to try things I haven't touched before.
 - 🌐 Enjoy working across the stack, from clean UI to reliable backend logic.
